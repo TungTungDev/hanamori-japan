@@ -4,6 +4,21 @@
 
 <img src="./play.svg" width="100%" alt="1. Import the .mrpack in Modrinth or Prism Launcher. 2. Open Singleplayer and choose Hanamori.">
 
+<p align="center">
+  <a href="./views/fuji.jpg"><img width="49%" src="./views/fuji.jpg" alt="Mount Fuji from the pagoda"></a>
+  <a href="./views/railway.jpg"><img width="49%" src="./views/railway.jpg" alt="Hanamori Station"></a>
+</p>
+
+<p align="center">
+  <a href="./views/castle.jpg"><img width="49%" src="./views/castle.jpg" alt="White Heron Castle"></a>
+  <a href="./views/shrine.jpg"><img width="49%" src="./views/shrine.jpg" alt="Offshore shrine from the ferry dock"></a>
+</p>
+
+<p align="center">
+  <a href="./views/yukimori.jpg"><img width="49%" src="./views/yukimori.jpg" alt="Yukimori in the snow"></a>
+  <a href="./views/festival.jpg"><img width="49%" src="./views/festival.jpg" alt="Lantern Night"></a>
+</p>
+
 <details>
 <summary>Controls and performance</summary>
 
