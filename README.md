@@ -1,3 +1,5 @@
+<h1><img src="./v1-warning.svg" width="100%" alt="THIS IS V1, EXPECT BUGS AND LAG"></h1>
+
 # Hanamori
 ## The Koyo Line
 
