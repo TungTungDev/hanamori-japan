@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-labelledby="title">
+  <title id="title">This is v1, expect bugs and lag</title>
+  <rect width="1200" height="126" rx="10" fill="#bc201d"/>
+  <path d="M60 93L94 31L128 93Z" fill="#fff5e5"/>
+  <path d="M94 53V70M94 81V82" fill="none" stroke="#bc201d" stroke-width="7" stroke-linecap="round"/>
+  <text x="155" y="82" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="bold" fill="#fff" textLength="979" lengthAdjust="spacingAndGlyphs">THIS IS V1, EXPECT BUGS AND LAG</text>
+</svg>
